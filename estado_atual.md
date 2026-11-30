@@ -1,7 +1,7 @@
-# Cheia — Rio do Sul (SC) — 2026-11-29 23:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-11-30 00:00 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 4.8 m — **ATENÇÃO** · tendência estável/caindo
-- SDC-00013: 4.98 m · DC-RS Dom Tito: 4.8 m · offset medido DC-RS−SDC: -0.18 m
+- SDC-00013: 4.97 m · DC-RS Dom Tito: 4.8 m · offset medido DC-RS−SDC: -0.17 m
 **Chuva 24h máx (drivers):** 2.2 mm
 **EVENTO ATIVO:** 🔴 SIM
 
@@ -17,8 +17,8 @@
 
 | Barragem | % no vale → agora | ΔV retido (hm³) | Fração aberta (média) | Comportas | Montante | Obs |
 |---|---|---|---|---|---|---|
-| Oeste | 30.69 → None | 0.0 | 0.83 | 7A/1F | 12.66 m |  |
-| Sul | 23.07 → None | 0.0 | 0.83 | 5A/1F | 16.95 m |  |
+| Oeste | 30.69 → 19.46 | 0.0 | 0.83 | 7A/1F | 12.61 m |  |
+| Sul | 23.07 → 11.48 | 0.0 | 0.83 | 5A/1F | 16.95 m |  |
 
 ## Chuva-jusante fundida DO ATO — soma horária desde o vale (33 h, cobertura 100%)
 
@@ -42,16 +42,16 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Alfredo Wagner 1.0, Rio do Cam
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | None | 7A/1F | 0 | 12.66 m | 29/11 23:20 |
-| Barragem Sul Ituporanga | None | 5A/1F | 0 | 16.95 m | 29/11 23:20 |
+| Barragem Oeste Taió | 19.46 | 7A/1F | 0 | 12.61 m | 29/11 23:50 |
+| Barragem Sul Ituporanga | 11.48 | 5A/1F | 0 | 16.95 m | 29/11 23:50 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.18 m** · fallback -0.1 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.17 m** · fallback -0.1 m
 - **A) SDC-00013:** baseline 3.74 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 3.64 m · pico v1.0 ~3.7 m (banda 3.2–4.2) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 4.98 m · DC-RS 4.8 m
+- nível atual: SDC 4.97 m · DC-RS 4.8 m
 
 ## ⚠ Avisos desta coleta
 
