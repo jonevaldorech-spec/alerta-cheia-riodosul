@@ -1,4 +1,4 @@
-# Cheia — Rio do Sul (SC) — 2026-11-30 01:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-11-30 02:00 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 4.8 m — **ATENÇÃO** · tendência estável/caindo
 - SDC-00013: 4.98 m · DC-RS Dom Tito: 4.8 m · offset medido DC-RS−SDC: -0.18 m
@@ -8,7 +8,7 @@
 **Pico estimado (v1.0, OFICIAL):** ~3.7 m (banda p10–p90 3.2–4.2 m) → **Normal**
 **Classe que dispara o alerta/e-mail: Normal**
 - baseline = VALE do ato: 3.64 m em 28/11 15:42 (DC-RS) · subida até agora 1.16 m
-- chuva-jusante do ato: 0.4 mm (drivers (divergiu +173% das ancoras); soma horária desde o vale (35 h, cobertura 100%)) · chuva-acima 0.6 mm
+- chuva-jusante do ato: 0.4 mm (drivers (divergiu +203% das ancoras); soma horária desde o vale (35 h, cobertura 100%)) · chuva-acima 0.6 mm
 - cj efetiva 1 mm = cj 0 + trânsito-acima 0 (fração de comportas aberta 0.83) + pluviômetro-ΔV 0 (ΔV do ato 0.0 hm³)
 - sombra (cj_lat, c/ laterais): ~3.7 m (cj 0 mm · Δcj_lat−cj_v07 = 0.0 mm, n_laterais=4)
 - modelo antigo v0.9 (conservador, sem crédito de retenção, chuva do ato): ~4.1 m → Normal (só comparação)
@@ -17,7 +17,7 @@
 
 | Barragem | % no vale → agora | ΔV retido (hm³) | Fração aberta (média) | Comportas | Montante | Obs |
 |---|---|---|---|---|---|---|
-| Oeste | 30.69 → 19.12 | 0.0 | 0.83 | 7A/1F | 12.55 m |  |
+| Oeste | 30.69 → 18.74 | 0.0 | 0.83 | 7A/1F | 12.48 m |  |
 | Sul | 23.07 → 11.48 | 0.0 | 0.83 | 5A/1F | 16.95 m |  |
 
 ## Chuva-jusante fundida DO ATO — soma horária desde o vale (35 h, cobertura 100%)
@@ -42,12 +42,12 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Alfredo Wagner 1.0, Rio do Cam
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 19.12 | 7A/1F | 0 | 12.55 m | 30/11 01:20 |
-| Barragem Sul Ituporanga | 11.48 | 5A/1F | 0 | 16.95 m | 30/11 01:20 |
+| Barragem Oeste Taió | 18.74 | 7A/1F | 0 | 12.48 m | 30/11 01:55 |
+| Barragem Sul Ituporanga | 11.48 | 5A/1F | 0 | 16.95 m | 30/11 01:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.18 m** · fallback -0.115 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.18 m** · fallback -0.12 m
 - **A) SDC-00013:** baseline 3.76 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 3.64 m · pico v1.0 ~3.7 m (banda 3.2–4.2) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
