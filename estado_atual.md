@@ -1,11 +1,11 @@
-# Cheia — Rio do Sul (SC) — 2026-12-04 07:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-04 07:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.18 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.99 m · DC-RS Dom Tito: 3.18 m · offset medido DC-RS−SDC: 0.19 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.17 m — **Normal** · tendência estável/caindo
+- SDC-00013: 2.98 m · DC-RS Dom Tito: 3.17 m · offset medido DC-RS−SDC: 0.19 m
 **Chuva 24h máx (drivers):** 1.1 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (16 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (17 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
@@ -21,22 +21,22 @@
 | Agrolandia | 0.0 |
 | Agronomica | 0.0 |
 
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 0.2, Alfredo Wagner 0.0, Taio_montante 0.0
+_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 0.3, Alfredo Wagner 0.0, Taio_montante 0.0
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.08 | 7A/1F | 0 | 3.5 m | 04/12 06:55 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 6.0 m | 04/12 06:55 |
+| Barragem Oeste Taió | 0.05 | 7A/1F | 0 | 3.3 m | 04/12 07:25 |
+| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.8 m | 04/12 07:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **0.19 m** · fallback -0.185 m
-- **A) SDC-00013:** baseline 3.21 m · pico v1.0 ~3.2 m (banda 2.7–3.7) → **Normal**
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **0.19 m** · fallback -0.18 m
+- **A) SDC-00013:** baseline 3.2 m · pico v1.0 ~3.2 m (banda 2.7–3.7) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 3.02 m · pico v1.0 ~3.0 m (banda 2.5–3.5) → **Normal**
 - **Δ pico (B − A): -0.20 m** · classe inalterada
-- nível atual: SDC 2.99 m · DC-RS 3.18 m
+- nível atual: SDC 2.98 m · DC-RS 3.17 m
 
 ## ⚠ Avisos desta coleta
 
