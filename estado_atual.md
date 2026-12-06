@@ -1,21 +1,16 @@
-# Cheia — Rio do Sul (SC) — 2026-12-05 23:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-05 23:30 (local −03)
 
 **Rio do Sul (SDC+offset (DC-RS indisponível, off=0.02)):** 2.54 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.52 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
-**Chuva 24h máx (drivers):** 0.1 mm
+**Chuva 24h máx (drivers):** 0.2 mm
 **EVENTO ATIVO:** 🟢 não
 
-**🎯 MODO CRISTA (nowcast — chuva encerrada, réguas-líder viradas):** pico ~2.54 m → **Normal** · crista já atingida/passando
-- método: projeção da trajetória (decaimento linear da taxa, validado −0,03/+0,02 nos ev.15/16). Taxa atual -1.227 m/h (anterior -0.016 m/h) · chuva-driver 2h 0.0 mm/h
-- réguas-líder: Pouso Redondo: virou · Trombudo Central: virou · Agrolandia: subindo
-- o v1.0 vira **TETO** (~0.1 m); o número acima é o nowcast e DECIDE o alerta.
-
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (19 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (20 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
 | Rio do Sul | 0.1 |
-| Ituporanga | 0.0 |
+| Ituporanga | 0.1 |
 | Taio | 0.0 |
 | Aurora | 0.0 |
 | Salete | 0.0 |
@@ -32,8 +27,8 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 0.9, Alfredo Wagn
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.04 | 7A/1F | None | 3.2 m | 05/12 22:50 |
-| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.8 m | 05/12 22:50 |
+| Barragem Oeste Taió | 0.04 | 7A/1F | None | 3.2 m | 05/12 23:25 |
+| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.8 m | 05/12 23:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
