@@ -1,15 +1,15 @@
-# Cheia — Rio do Sul (SC) — 2026-12-06 00:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-06 00:30 (local −03)
 
 **Rio do Sul (SDC+offset (DC-RS indisponível, off=0.02)):** 2.53 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.51 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
 **Chuva 24h máx (drivers):** 0.6 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (20 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (21 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
-| Ituporanga | 0.3 |
+| Ituporanga | 0.5 |
 | Rio do Sul | 0.1 |
 | Taio | 0.0 |
 | Aurora | 0.0 |
@@ -21,14 +21,14 @@
 | Trombudo Central | 0.0 |
 | Agronomica | 0.0 |
 
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 0.9, Alfredo Wagner 0.0, Taio_montante 0.0
+_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 0.9, Alfredo Wagner 0.3, Taio_montante 0.0
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.04 | 7A/1F | None | 3.2 m | 05/12 23:50 |
-| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.8 m | 05/12 23:50 |
+| Barragem Oeste Taió | 0.04 | 7A/1F | None | 3.2 m | 06/12 00:20 |
+| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.8 m | 06/12 00:20 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
