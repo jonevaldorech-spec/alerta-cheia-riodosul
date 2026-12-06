@@ -1,14 +1,9 @@
-# Cheia — Rio do Sul (SC) — 2026-12-05 20:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-05 21:00 (local −03)
 
-**Rio do Sul (SDC+offset (DC-RS indisponível, off=0.02)):** 2.54 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.52 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
+**Rio do Sul (SDC+offset (DC-RS indisponível, off=0.02)):** 2.53 m — **Normal** · tendência estável/caindo
+- SDC-00013: 2.51 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
 **Chuva 24h máx (drivers):** 0.1 mm
 **EVENTO ATIVO:** 🟢 não
-
-**🎯 MODO CRISTA (nowcast — chuva encerrada, réguas-líder viradas):** pico ~2.54 m → **Normal** · crista já atingida/passando
-- método: projeção da trajetória (decaimento linear da taxa, validado −0,03/+0,02 nos ev.15/16). Taxa atual -1.227 m/h (anterior -0.016 m/h) · chuva-driver 2h 0.0 mm/h
-- réguas-líder: Pouso Redondo: virou · Trombudo Central: virou · Agrolandia: subindo
-- o v1.0 vira **TETO** (~0.1 m); o número acima é o nowcast e DECIDE o alerta.
 
 ## Chuva-jusante fundida DO ATO — soma horária desde o vale (17 h, cobertura 100%)
 
@@ -32,8 +27,8 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 0.9, Alfredo Wagn
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.04 | 7A/1F | None | 3.2 m | 05/12 20:25 |
-| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.8 m | 05/12 20:25 |
+| Barragem Oeste Taió | 0.04 | 7A/1F | None | 3.2 m | 05/12 20:55 |
+| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.8 m | 05/12 20:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
@@ -41,7 +36,7 @@ Referência ATIVA: **SDC+offset (DC-RS indisponível, off=0.02)** · offset medi
 - **A) SDC-00013:** baseline 0.07 m · pico v1.0 ~0.1 m (banda -0.4–0.6) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 0.09 m · pico v1.0 ~0.1 m (banda -0.4–0.6) → **Normal**
 - **Δ pico (B − A): +0.00 m** · classe inalterada
-- nível atual: SDC 2.52 m · DC-RS None m
+- nível atual: SDC 2.51 m · DC-RS None m
 
 ## ⚠ Avisos desta coleta
 
