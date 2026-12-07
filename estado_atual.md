@@ -1,6 +1,6 @@
-# Cheia — Rio do Sul (SC) — 2026-12-06 22:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-06 23:00 (local −03)
 
-**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.14)):** 2.23 m — **Normal** · tendência estável/caindo
+**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.14)):** 2.23 m — **Normal** · tendência subindo
 - SDC-00013: 2.37 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
 **Chuva 24h máx (drivers):** 0.6 mm
 **EVENTO ATIVO:** 🟢 não
@@ -21,19 +21,19 @@
 | Trombudo Central | 0.0 |
 | Agronomica | 0.0 |
 
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 2.3, Alfredo Wagner 0.4, Taio_montante 0.0
+_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 1.1, Alfredo Wagner 0.4, Taio_montante 0.0
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | None | 3.1 m | 06/12 22:20 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 6.0 m | 06/12 22:20 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | None | 3.1 m | 06/12 22:55 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 6.0 m | 06/12 22:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
 Referência ATIVA: **SDC+offset (DC-RS indisponível, off=-0.14)** · offset medido DC-RS−SDC: **None m** · fallback -0.14 m
-- **A) SDC-00013:** baseline 0.23 m · pico v1.0 ~0.2 m (banda -0.2–0.7) → **Normal**
+- **A) SDC-00013:** baseline 0.23 m · pico v1.0 ~0.2 m (banda -0.3–0.7) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 0.09 m · pico v1.0 ~0.1 m (banda -0.4–0.6) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
 - nível atual: SDC 2.37 m · DC-RS None m
@@ -41,4 +41,4 @@ Referência ATIVA: **SDC+offset (DC-RS indisponível, off=-0.14)** · offset med
 ## ⚠ Avisos desta coleta
 
 - DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
-- Sensores TRAVADOS (descartados na fusão): 00022 (), 00125 (Rio do Campo (H))
+- Sensores TRAVADOS (descartados na fusão): 00022 ()
