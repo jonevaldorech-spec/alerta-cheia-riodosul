@@ -1,4 +1,4 @@
-# Cheia — Rio do Sul (SC) — 2026-12-07 04:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-07 04:50 (local −03)
 
 **Rio do Sul (SDC+offset (DC-RS indisponível, off=-2.52)):** -0.15 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.37 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
@@ -27,8 +27,8 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 1.5, Alfredo Wagn
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | None | 3.1 m | 07/12 04:25 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 6.0 m | 07/12 04:25 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | None | 3.1 m | 07/12 04:45 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 6.0 m | 07/12 04:45 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
