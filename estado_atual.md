@@ -1,11 +1,11 @@
-# Cheia — Rio do Sul (SC) — 2026-12-06 21:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-06 21:03 (local −03)
 
-**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.14)):** 2.23 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.37 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
+**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.14)):** 2.22 m — **Normal** · tendência estável/caindo
+- SDC-00013: 2.36 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
 **Chuva 24h máx (drivers):** 0.6 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (41 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (42 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
@@ -36,7 +36,7 @@ Referência ATIVA: **SDC+offset (DC-RS indisponível, off=-0.14)** · offset med
 - **A) SDC-00013:** baseline 0.23 m · pico v1.0 ~0.2 m (banda -0.3–0.7) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 0.09 m · pico v1.0 ~0.1 m (banda -0.4–0.6) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 2.37 m · DC-RS None m
+- nível atual: SDC 2.36 m · DC-RS None m
 
 ## ⚠ Avisos desta coleta
 
