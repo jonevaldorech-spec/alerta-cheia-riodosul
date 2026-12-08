@@ -1,4 +1,4 @@
-# Cheia — Rio do Sul (SC) — 2026-12-08 04:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-08 04:32 (local −03)
 
 **Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.24)):** 2.04 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.28 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
