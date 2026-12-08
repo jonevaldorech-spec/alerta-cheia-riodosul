@@ -1,8 +1,8 @@
-# Cheia — Rio do Sul (SC) — 2026-12-08 09:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-08 10:00 (local −03)
 
-**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.24)):** 1.98 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.22 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
-**Chuva 24h máx (drivers):** 0.2 mm
+**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.24)):** 1.99 m — **Normal** · tendência subindo
+- SDC-00013: 2.23 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
+**Chuva 24h máx (drivers):** 0.3 mm
 **EVENTO ATIVO:** 🟢 não
 
 **🎯 MODO CRISTA (nowcast — chuva encerrada, réguas-líder viradas):** pico ~2.46 m → **Normal** · crista já atingida/passando
@@ -26,14 +26,14 @@
 | Trombudo Central | 0.0 |
 | Agronomica | 0.0 |
 
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 3.4, Alfredo Wagner 0.4, Taio_montante 0.0
+_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 3.2, Alfredo Wagner 0.4, Taio_montante 0.0
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 08/12 09:25 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 4.8 m | 08/12 09:25 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 08/12 09:55 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 4.8 m | 08/12 09:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
@@ -41,7 +41,7 @@ Referência ATIVA: **SDC+offset (DC-RS indisponível, off=-0.24)** · offset med
 - **A) SDC-00013:** baseline 0.33 m · pico v1.0 ~0.3 m (banda -0.1–0.8) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 0.09 m · pico v1.0 ~0.1 m (banda -0.4–0.6) → **Normal**
 - **Δ pico (B − A): -0.20 m** · classe inalterada
-- nível atual: SDC 2.22 m · DC-RS None m
+- nível atual: SDC 2.23 m · DC-RS None m
 
 ## ⚠ Avisos desta coleta
 
