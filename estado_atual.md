@@ -1,16 +1,16 @@
-# Cheia — Rio do Sul (SC) — 2026-12-08 11:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-08 11:30 (local −03)
 
-**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.24)):** 1.96 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.2 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.19 m — **Normal** · tendência subindo
+- SDC-00013: 2.2 m · DC-RS Dom Tito: 2.19 m · offset medido DC-RS−SDC: -0.01 m
 **Chuva 24h máx (drivers):** 0.3 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (79 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (80 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
+| Rio do Sul | 0.3 |
 | Ituporanga | 0.3 |
-| Rio do Sul | 0.2 |
 | Salete | 0.2 |
 | Taio | 0.1 |
 | Aurora | 0.0 |
@@ -27,18 +27,17 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 3.2, Alfredo Wagn
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 08/12 10:55 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 4.8 m | 08/12 10:55 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 08/12 11:25 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 4.8 m | 08/12 11:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **SDC+offset (DC-RS indisponível, off=-0.24)** · offset medido DC-RS−SDC: **None m** · fallback -0.24 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.01 m** · fallback -0.24 m
 - **A) SDC-00013:** baseline 0.33 m · pico v1.0 ~0.3 m (banda -0.1–0.8) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 0.09 m · pico v1.0 ~0.1 m (banda -0.4–0.6) → **Normal**
 - **Δ pico (B − A): -0.20 m** · classe inalterada
-- nível atual: SDC 2.2 m · DC-RS None m
+- nível atual: SDC 2.2 m · DC-RS 2.19 m
 
 ## ⚠ Avisos desta coleta
 
-- DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
 - Sensores TRAVADOS (descartados na fusão): 00022 ()
