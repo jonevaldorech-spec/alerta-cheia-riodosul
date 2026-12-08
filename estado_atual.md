@@ -1,27 +1,9 @@
-# Cheia — Rio do Sul (SC) — 2026-12-08 07:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-08 08:00 (local −03)
 
-**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.24)):** 2.01 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.25 m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
+**Rio do Sul (SDC+offset (DC-RS indisponível, off=-0.24)):** None m — **?** · tendência estável/caindo
+- SDC-00013: None m · DC-RS Dom Tito: None m · offset medido DC-RS−SDC: None m · ⚠ DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
 **Chuva 24h máx (drivers):** 0.2 mm
 **EVENTO ATIVO:** 🟢 não
-
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (76 h, cobertura 100%)
-
-| Município | Chuva do ato (mm) |
-|---|---|
-| Ituporanga | 0.3 |
-| Salete | 0.2 |
-| Rio do Sul | 0.1 |
-| Taio | 0.1 |
-| Aurora | 0.0 |
-| Rio do Oeste | 0.0 |
-| Laurentino | 0.0 |
-| Pouso Redondo | 0.0 |
-| Agrolandia | 0.0 |
-| Trombudo Central | 0.0 |
-| Agronomica | 0.0 |
-
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 2.9, Alfredo Wagner 0.4, Taio_montante 0.0
 
 ## Barragens (Asthon)
 
@@ -33,12 +15,11 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 2.9, Alfredo Wagn
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
 Referência ATIVA: **SDC+offset (DC-RS indisponível, off=-0.24)** · offset medido DC-RS−SDC: **None m** · fallback -0.24 m
-- **A) SDC-00013:** baseline 0.33 m · pico v1.0 ~0.3 m (banda -0.1–0.8) → **Normal**
-- **B) DC-RS Dom Tito:** baseline 0.09 m · pico v1.0 ~0.1 m (banda -0.4–0.6) → **Normal**
-- **Δ pico (B − A): -0.20 m** · classe inalterada
-- nível atual: SDC 2.25 m · DC-RS None m
+- **A) SDC-00013:** baseline 0.33 m · (estimador indisponível)
+- **B) DC-RS Dom Tito:** baseline 0.09 m · (estimador indisponível)
+- nível atual: SDC None m · DC-RS None m
 
 ## ⚠ Avisos desta coleta
 
 - DC-RS Ponte Dom Tito indisponível nesta coleta — usando SDC+offset
-- Sensores TRAVADOS (descartados na fusão): 00022 ()
+- Sensores TRAVADOS (descartados na fusão): 00001 (SDC-SC Agronômica), 00008 (SDC-SC Aurora), 00010 (SDC-SC Rio do Campo), 00013 (SDC-SC Rio do Sul), 00014 (SDC-SC Trombudo Central 1), 00016 (SDC-SC Alfredo Wagner), 00022 (), 00025 (SDC-SC Agrolândia), 00031 (SDC-SC Laurentino), 00033 (SDC-SC Pouso Redondo), 00035 (SDC-SC Trombudo Central 2), 00039 (SDC-SC Ituporanga), 00041 (SDC-SC Taió), 00065 (SDC-SC Salete (H)), 00066 (SDC-SC Taio (H)), 00067 (SDC-SC Aurora (H)), 00085 (Ituporanga (H)), 00086 (Atalanta (H)), 00087 (Alfredo Wagner (H)), 00125 (Rio do Campo (H)), 00129 (Braço do Trombudo), 00146 (Petrolândia), 00162 (Mirim Doce), 00171 (Taió (H)), 00179 (Rio do Oeste)
