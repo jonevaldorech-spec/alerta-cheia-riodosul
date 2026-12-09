@@ -1,7 +1,7 @@
-# Cheia — Rio do Sul (SC) — 2026-12-09 06:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-09 06:30 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.06 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.11 m · DC-RS Dom Tito: 2.06 m · offset medido DC-RS−SDC: -0.05 m
+- SDC-00013: 2.1 m · DC-RS Dom Tito: 2.06 m · offset medido DC-RS−SDC: -0.04 m
 **Chuva 24h máx (drivers):** 3.4 mm
 **EVENTO ATIVO:** 🟢 não
 
@@ -21,22 +21,22 @@
 | Trombudo Central | 0.0 |
 | Agronomica | 0.0 |
 
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 1.2, Alfredo Wagner 0.0, Taio_montante 0.0
+_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 1.2, Taio_montante 0.2, Alfredo Wagner 0.0
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.02 | 7A/1F | 0 | 2.9 m | 09/12 05:55 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 4.0 m | 09/12 05:55 |
+| Barragem Oeste Taió | 0.02 | 7A/1F | 0 | 2.9 m | 09/12 06:25 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 4.0 m | 09/12 06:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.05 m** · fallback -0.03 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.04 m** · fallback -0.03 m
 - **A) SDC-00013:** baseline 2.09 m · pico v1.0 ~2.1 m (banda 1.6–2.6) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 2.06 m · pico v1.0 ~2.1 m (banda 1.6–2.6) → **Normal**
 - **Δ pico (B − A): +0.00 m** · classe inalterada
-- nível atual: SDC 2.11 m · DC-RS 2.06 m
+- nível atual: SDC 2.1 m · DC-RS 2.06 m
 
 ## ⚠ Avisos desta coleta
 
