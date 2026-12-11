@@ -1,11 +1,11 @@
-# Cheia — Rio do Sul (SC) — 2026-12-11 00:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-11 00:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.09 m — **Normal** · tendência subindo
-- SDC-00013: 2.14 m · DC-RS Dom Tito: 2.09 m · offset medido DC-RS−SDC: -0.05 m
-**Chuva 24h máx (drivers):** 10.4 mm
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.1 m — **Normal** · tendência subindo
+- SDC-00013: 2.15 m · DC-RS Dom Tito: 2.1 m · offset medido DC-RS−SDC: -0.05 m
+**Chuva 24h máx (drivers):** 8.0 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (38 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (39 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
@@ -27,8 +27,8 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 8.6, Alfredo Wagn
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.06 | 7A/1F | 0 | 3.4 m | 10/12 23:55 |
-| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.9 m | 10/12 23:55 |
+| Barragem Oeste Taió | 0.06 | 7A/1F | 0 | 3.4 m | 11/12 00:25 |
+| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 6.9 m | 11/12 00:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
@@ -36,7 +36,7 @@ Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SD
 - **A) SDC-00013:** baseline 2.08 m · pico v1.0 ~2.4 m (banda 1.9–2.9) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 2.03 m · pico v1.0 ~2.4 m (banda 1.9–2.9) → **Normal**
 - **Δ pico (B − A): +0.00 m** · classe inalterada
-- nível atual: SDC 2.14 m · DC-RS 2.09 m
+- nível atual: SDC 2.15 m · DC-RS 2.1 m
 
 ## ⚠ Avisos desta coleta
 
