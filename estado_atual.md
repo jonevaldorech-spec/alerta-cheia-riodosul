@@ -1,13 +1,13 @@
-# Cheia — Rio do Sul (SC) — 2026-12-12 04:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-12 05:00 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.12 m — **Normal** · tendência subindo
-- SDC-00013: 2.17 m · DC-RS Dom Tito: 2.12 m · offset medido DC-RS−SDC: -0.05 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.13 m — **Normal** · tendência subindo
+- SDC-00013: 2.19 m · DC-RS Dom Tito: 2.13 m · offset medido DC-RS−SDC: -0.06 m
 **Chuva 24h máx (drivers):** 32.2 mm
 **EVENTO ATIVO:** 🔴 SIM
 
 **Pico estimado (v1.0, OFICIAL):** ~3.1 m (banda p10–p90 2.6–3.6 m) → **Normal**
 **Classe que dispara o alerta/e-mail: Normal**
-- baseline = VALE do ato: 2.03 m em 09/12 10:10 (DC-RS) · subida até agora 0.09 m
+- baseline = VALE do ato: 2.03 m em 09/12 10:10 (DC-RS) · subida até agora 0.1 m
 - chuva-jusante do ato: 24.1 mm (ancoras; soma horária desde o vale (67 h, cobertura 100%)) · chuva-acima 23.8 mm
 - cj efetiva 29 mm = cj 24 + trânsito-acima 5 (fração de comportas aberta 0.53) + pluviômetro-ΔV 0 (ΔV do ato 0.0 hm³)
 - sombra (cj_lat, c/ laterais): ~3.3 m (cj 29 mm · Δcj_lat−cj_v07 = 4.6 mm, n_laterais=4)
@@ -42,16 +42,16 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Taio_montante 38.0, Rio do Cam
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 12/12 04:25 |
-| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 7.0 m | 12/12 04:25 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 12/12 04:55 |
+| Barragem Sul Ituporanga | 0.01 | 1A/5F | 0 | 7.0 m | 12/12 04:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.05 m** · fallback -0.06 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.06 m** · fallback -0.06 m
 - **A) SDC-00013:** baseline 2.09 m · pico v1.0 ~3.2 m (banda 2.7–3.7) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 2.03 m · pico v1.0 ~3.1 m (banda 2.6–3.6) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 2.17 m · DC-RS 2.12 m
+- nível atual: SDC 2.19 m · DC-RS 2.13 m
 
 ## ⚠ Avisos desta coleta
 
