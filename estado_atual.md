@@ -1,6 +1,6 @@
-# Cheia — Rio do Sul (SC) — 2026-12-14 13:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-14 14:00 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.87 m — **Normal** · tendência estável/caindo
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.87 m — **Normal** · tendência subindo
 - SDC-00013: 2.94 m · DC-RS Dom Tito: 2.87 m · offset medido DC-RS−SDC: -0.07 m
 **Chuva 24h máx (drivers):** 19.9 mm
 **EVENTO ATIVO:** 🟢 não
@@ -9,26 +9,26 @@
 
 | Município | Chuva do ato (mm) |
 |---|---|
-| Taio | 1.6 |
-| Pouso Redondo | 1.2 |
-| Rio do Sul | 0.8 |
-| Agrolandia | 0.8 |
-| Trombudo Central | 0.5 |
-| Laurentino | 0.4 |
+| Taio | 1.5 |
+| Pouso Redondo | 0.8 |
+| Rio do Sul | 0.7 |
+| Rio do Oeste | 0.4 |
+| Agrolandia | 0.4 |
+| Trombudo Central | 0.3 |
+| Laurentino | 0.2 |
 | Aurora | 0.2 |
-| Rio do Oeste | 0.2 |
 | Ituporanga | 0.1 |
 | Salete | 0.0 |
 | Agronomica | 0.0 |
 
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 1.3, Taio_montante 0.8, Alfredo Wagner 0.1
+_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 1.1, Taio_montante 0.8, Alfredo Wagner 0.3
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.1 m | 14/12 13:25 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 6.7 m | 14/12 13:25 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.1 m | 14/12 13:55 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 6.7 m | 14/12 13:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
