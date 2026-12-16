@@ -1,7 +1,7 @@
-# Cheia — Rio do Sul (SC) — 2026-12-15 23:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-16 00:00 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.52 m — **Normal** · tendência subindo
-- SDC-00013: 3.6 m · DC-RS Dom Tito: 3.52 m · offset medido DC-RS−SDC: -0.08 m
+- SDC-00013: 3.61 m · DC-RS Dom Tito: 3.52 m · offset medido DC-RS−SDC: -0.09 m
 **Chuva 24h máx (drivers):** 2.0 mm
 **EVENTO ATIVO:** 🟢 não
 
@@ -21,23 +21,23 @@
 | Ituporanga | 1.9 |
 | Salete | 1.0 |
 
-_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 9.8, Alfredo Wagner 4.5, Taio_montante 2.4
+_Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 6.8, Alfredo Wagner 4.5, Taio_montante 2.4
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.19 | 7A/1F | 0 | 4.1 m | 15/12 23:25 |
-| Barragem Sul Ituporanga | 0.21 | 2A/4F | 0 | 8.4 m | 15/12 23:25 |
+| Barragem Oeste Taió | 0.19 | 7A/1F | 0 | 4.1 m | 15/12 23:55 |
+| Barragem Sul Ituporanga | 0.21 | 2A/4F | 0 | 8.4 m | 15/12 23:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.08 m** · fallback -0.07 m
-- **A) SDC-00013:** baseline 2.89 m · pico v1.0 ~3.1 m (banda 2.6–3.6) → **Normal**
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.09 m** · fallback -0.07 m
+- **A) SDC-00013:** baseline 2.89 m · pico v1.0 ~3.0 m (banda 2.6–3.5) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 2.82 m · pico v1.0 ~3.0 m (banda 2.5–3.5) → **Normal**
-- **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 3.6 m · DC-RS 3.52 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.86 m
+- **Δ pico (B − A): +0.00 m** · classe inalterada
+- nível atual: SDC 3.61 m · DC-RS 3.52 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.86 m
 
 ## ⚠ Avisos desta coleta
 
-- Sensores TRAVADOS (descartados na fusão): 00022 (), 00125 (Rio do Campo (H))
+- Sensores TRAVADOS (descartados na fusão): 00022 ()
