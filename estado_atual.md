@@ -1,11 +1,16 @@
-# Cheia — Rio do Sul (SC) — 2026-12-16 10:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-16 10:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.45 m — **Normal** · tendência estável/caindo
-- SDC-00013: 3.53 m · DC-RS Dom Tito: 3.45 m · offset medido DC-RS−SDC: -0.08 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.43 m — **Normal** · tendência estável/caindo
+- SDC-00013: 3.51 m · DC-RS Dom Tito: 3.43 m · offset medido DC-RS−SDC: -0.08 m
 **Chuva 24h máx (drivers):** 0.2 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (43 h, cobertura 100%)
+**🎯 MODO CRISTA (nowcast — chuva encerrada, réguas-líder viradas):** pico ~3.44 m → **Normal** · crista já atingida/passando
+- método: projeção da trajetória (decaimento linear da taxa, validado −0,03/+0,02 nos ev.15/16). Taxa atual -0.04 m/h (anterior -0.009 m/h) · chuva-driver 2h 0.0 mm/h
+- réguas-líder: Pouso Redondo: virou · Trombudo Central: subindo · Agrolandia: virou
+- o v1.0 vira **TETO** (~3.0 m); o número acima é o nowcast e DECIDE o alerta.
+
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (44 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
@@ -27,8 +32,8 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 7.8, Alfredo Wagn
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.07 | 7A/1F | 0 | 3.45 m | 16/12 09:55 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 5.5 m | 16/12 09:55 |
+| Barragem Oeste Taió | 0.07 | 7A/1F | 0 | 3.45 m | 16/12 10:25 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 5.5 m | 16/12 10:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
@@ -36,7 +41,7 @@ Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SD
 - **A) SDC-00013:** baseline 2.9 m · pico v1.0 ~3.0 m (banda 2.6–3.5) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 2.82 m · pico v1.0 ~3.0 m (banda 2.5–3.5) → **Normal**
 - **Δ pico (B − A): +0.00 m** · classe inalterada
-- nível atual: SDC 3.53 m · DC-RS 3.45 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.96 m
+- nível atual: SDC 3.51 m · DC-RS 3.43 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.92 m
 
 ## ⚠ Avisos desta coleta
 
