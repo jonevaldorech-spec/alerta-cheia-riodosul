@@ -1,7 +1,7 @@
-# Cheia — Rio do Sul (SC) — 2026-12-17 04:03 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-17 04:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.89 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.98 m · DC-RS Dom Tito: 2.89 m · offset medido DC-RS−SDC: -0.09 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.88 m — **Normal** · tendência estável/caindo
+- SDC-00013: 2.97 m · DC-RS Dom Tito: 2.88 m · offset medido DC-RS−SDC: -0.09 m
 **Chuva 24h máx (drivers):** 0.6 mm
 **EVENTO ATIVO:** 🟢 não
 
@@ -9,15 +9,15 @@
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.04 | 7A/1F | 0 | 3.25 m | 17/12 03:55 |
-| Barragem Sul Ituporanga | 0.05 | 1A/5F | 0 | 7.5 m | 17/12 03:55 |
+| Barragem Oeste Taió | 0.04 | 7A/1F | 0 | 3.25 m | 17/12 04:25 |
+| Barragem Sul Ituporanga | 0.05 | 1A/5F | 0 | 7.5 m | 17/12 04:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
 Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.09 m** · fallback -0.08 m
-- **A) SDC-00013:** baseline 2.97 m · (estimador indisponível)
-- **B) DC-RS Dom Tito:** baseline 2.89 m · (estimador indisponível)
-- nível atual: SDC 2.98 m · DC-RS 2.89 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.5 m
+- **A) SDC-00013:** baseline 2.96 m · (estimador indisponível)
+- **B) DC-RS Dom Tito:** baseline 2.88 m · (estimador indisponível)
+- nível atual: SDC 2.97 m · DC-RS 2.88 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.49 m
 
 ## ⚠ Avisos desta coleta
 
