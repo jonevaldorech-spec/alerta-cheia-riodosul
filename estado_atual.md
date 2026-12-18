@@ -1,25 +1,24 @@
-# Cheia — Rio do Sul (SC) — 2026-12-18 12:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-18 12:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.36 m — **Normal** · tendência estável/caindo
-- SDC-00013: None m · DC-RS Dom Tito: 2.36 m · offset medido DC-RS−SDC: None m
-**Chuva 24h máx (drivers):** 0 mm
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.35 m — **Normal** · tendência estável/caindo
+- SDC-00013: 2.41 m · DC-RS Dom Tito: 2.35 m · offset medido DC-RS−SDC: -0.06 m
+**Chuva 24h máx (drivers):** 1.0 mm
 **EVENTO ATIVO:** 🟢 não
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.02 | 7A/1F | 0 | 2.9 m | 18/12 11:55 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 5.5 m | 18/12 11:50 |
+| Barragem Oeste Taió | 0.02 | 7A/1F | 0 | 2.9 m | 18/12 12:25 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 5.5 m | 18/12 12:20 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **None m** · fallback -0.06 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.06 m** · fallback -0.06 m
 - **A) SDC-00013:** baseline 2.41 m · (estimador indisponível)
 - **B) DC-RS Dom Tito:** baseline 2.35 m · (estimador indisponível)
-- nível atual: SDC None m · DC-RS 2.36 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.17 m
+- nível atual: SDC 2.41 m · DC-RS 2.35 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 3.03 m
 
 ## ⚠ Avisos desta coleta
 
-- estado(Qualle): <urlopen error timed out>
-- histórico SDC: <urlopen error timed out>
+- Sensores TRAVADOS (descartados na fusão): 00022 ()
