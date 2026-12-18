@@ -1,15 +1,15 @@
-# Cheia — Rio do Sul (SC) — 2026-12-18 20:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-18 20:31 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.1 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.14 m · DC-RS Dom Tito: 2.1 m · offset medido DC-RS−SDC: -0.04 m
-**Chuva 24h máx (drivers):** 7.6 mm
+**Chuva 24h máx (drivers):** 7.8 mm
 **EVENTO ATIVO:** 🟢 não
 
 ## Chuva-jusante fundida DO ATO — acumulado rolante ch6h do painel (histórico do ato insuficiente: 1 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
-| Ituporanga | 7.6 |
+| Ituporanga | 7.8 |
 | Pouso Redondo | 1.8 |
 | Rio do Sul | 0.0 |
 | Taio | 0.0 |
@@ -36,7 +36,7 @@ Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SD
 - **A) SDC-00013:** baseline 2.16 m · pico v1.0 ~2.2 m (banda 1.7–2.7) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 2.1 m · pico v1.0 ~2.1 m (banda 1.6–2.6) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 2.14 m · DC-RS 2.1 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 2.54 m
+- nível atual: SDC 2.14 m · DC-RS 2.1 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 2.55 m
 
 ## ⚠ Avisos desta coleta
 
