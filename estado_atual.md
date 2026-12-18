@@ -1,18 +1,18 @@
-# Cheia — Rio do Sul (SC) — 2026-12-18 15:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-18 15:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.3 m — **Normal** · tendência estável/caindo
-- SDC-00013: 2.35 m · DC-RS Dom Tito: 2.3 m · offset medido DC-RS−SDC: -0.05 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.28 m — **Normal** · tendência estável/caindo
+- SDC-00013: 2.32 m · DC-RS Dom Tito: 2.28 m · offset medido DC-RS−SDC: -0.04 m
 **Chuva 24h máx (drivers):** 3.0 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — acumulado rolante ch6h do painel (histórico do ato insuficiente: 1 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — acumulado rolante ch6h do painel (histórico do ato insuficiente: 0 h, cobertura 0%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
 | Salete | 3.0 |
 | Pouso Redondo | 1.8 |
 | Taio | 0.2 |
-| Rio do Sul | 0.1 |
+| Rio do Sul | 0.0 |
 | Ituporanga | 0.0 |
 | Aurora | 0.0 |
 | Rio do Oeste | 0.0 |
@@ -27,16 +27,16 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Rio do Campo 5.8, Alfredo Wagn
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.02 | 7A/1F | 0 | 2.9 m | 18/12 14:55 |
-| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 5.5 m | 18/12 14:55 |
+| Barragem Oeste Taió | 0.02 | 7A/1F | 0 | 2.9 m | 18/12 15:25 |
+| Barragem Sul Ituporanga | 0.0 | 1A/5F | 0 | 5.5 m | 18/12 15:25 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.05 m** · fallback -0.06 m
-- **A) SDC-00013:** baseline 2.35 m · pico v1.0 ~2.4 m (banda 1.9–2.9) → **Normal**
-- **B) DC-RS Dom Tito:** baseline 2.29 m · pico v1.0 ~2.3 m (banda 1.8–2.8) → **Normal**
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.04 m** · fallback -0.06 m
+- **A) SDC-00013:** baseline 2.33 m · pico v1.0 ~2.4 m (banda 1.9–2.9) → **Normal**
+- **B) DC-RS Dom Tito:** baseline 2.27 m · pico v1.0 ~2.3 m (banda 1.8–2.8) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 2.35 m · DC-RS 2.3 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 2.76 m
+- nível atual: SDC 2.32 m · DC-RS 2.28 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 2.67 m
 
 ## ⚠ Avisos desta coleta
 
