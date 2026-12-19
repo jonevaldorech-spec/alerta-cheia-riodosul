@@ -1,13 +1,13 @@
-# Cheia — Rio do Sul (SC) — 2026-12-19 11:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-19 11:31 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.95 m — **Normal** · tendência subindo
-- SDC-00013: 3.98 m · DC-RS Dom Tito: 3.95 m · offset medido DC-RS−SDC: -0.03 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.98 m — **Normal** · tendência subindo
+- SDC-00013: 3.98 m · DC-RS Dom Tito: 3.98 m · offset medido DC-RS−SDC: 0.0 m
 **Chuva 24h máx (drivers):** 81.1 mm
 **EVENTO ATIVO:** 🔴 SIM
 
 **Pico estimado (v1.0, OFICIAL):** ~3.8 m (banda p10–p90 3.3–4.3 m) → **Normal**
 **Classe que dispara o alerta/e-mail: Normal**
-- baseline = VALE do ato: 2.09 m em 18/12 20:55 (DC-RS) · subida até agora 1.86 m
+- baseline = VALE do ato: 2.09 m em 18/12 20:55 (DC-RS) · subida até agora 1.89 m
 - chuva-jusante do ato: 37.4 mm (ancoras; soma horária desde o vale (15 h, cobertura 100%)) · chuva-acima 37.2 mm
 - cj efetiva 47 mm = cj 37 + trânsito-acima 10 (fração de comportas aberta 0.62) + pluviômetro-ΔV 0 (ΔV do ato 0.0 hm³)
 - sombra (cj_lat, c/ laterais): ~3.8 m (cj 39 mm · Δcj_lat−cj_v07 = 0.2 mm, n_laterais=4)
@@ -47,11 +47,11 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Alfredo Wagner 54.3, Rio do Ca
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.03 m** · fallback -0.05 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **0.0 m** · fallback -0.05 m
 - **A) SDC-00013:** baseline 2.14 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
 - **B) DC-RS Dom Tito:** baseline 2.09 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
 - **Δ pico (B − A): +0.00 m** · classe inalterada
-- nível atual: SDC 3.98 m · DC-RS 3.95 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 7.8 m
+- nível atual: SDC 3.98 m · DC-RS 3.98 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 7.81 m
 
 ## ⚠ Avisos desta coleta
 
