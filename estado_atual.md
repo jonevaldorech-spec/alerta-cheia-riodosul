@@ -1,15 +1,15 @@
-# Cheia — Rio do Sul (SC) — 2026-12-19 11:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-19 11:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.7 m — **Normal** · tendência subindo
-- SDC-00013: 3.72 m · DC-RS Dom Tito: 3.7 m · offset medido DC-RS−SDC: -0.02 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.95 m — **Normal** · tendência subindo
+- SDC-00013: 3.98 m · DC-RS Dom Tito: 3.95 m · offset medido DC-RS−SDC: -0.03 m
 **Chuva 24h máx (drivers):** 81.1 mm
 **EVENTO ATIVO:** 🔴 SIM
 
-**Pico estimado (v1.0, OFICIAL):** ~3.7 m (banda p10–p90 3.3–4.2 m) → **Normal**
+**Pico estimado (v1.0, OFICIAL):** ~3.8 m (banda p10–p90 3.3–4.3 m) → **Normal**
 **Classe que dispara o alerta/e-mail: Normal**
-- baseline = VALE do ato: 2.09 m em 18/12 20:55 (DC-RS) · subida até agora 1.61 m
-- chuva-jusante do ato: 37.4 mm (ancoras; soma horária desde o vale (14 h, cobertura 99%)) · chuva-acima 37.2 mm
-- cj efetiva 47 mm = cj 37 + trânsito-acima 9 (fração de comportas aberta 0.61) + pluviômetro-ΔV 0 (ΔV do ato 0.0 hm³)
+- baseline = VALE do ato: 2.09 m em 18/12 20:55 (DC-RS) · subida até agora 1.86 m
+- chuva-jusante do ato: 37.4 mm (ancoras; soma horária desde o vale (15 h, cobertura 100%)) · chuva-acima 37.2 mm
+- cj efetiva 47 mm = cj 37 + trânsito-acima 10 (fração de comportas aberta 0.62) + pluviômetro-ΔV 0 (ΔV do ato 0.0 hm³)
 - sombra (cj_lat, c/ laterais): ~3.8 m (cj 39 mm · Δcj_lat−cj_v07 = 0.2 mm, n_laterais=4)
 - modelo antigo v0.9 (conservador, sem crédito de retenção, chuva do ato): ~4.5 m → Normal (só comparação)
 
@@ -18,9 +18,9 @@
 | Barragem | % no vale → agora | ΔV retido (hm³) | Fração aberta (média) | Comportas | Montante | Obs |
 |---|---|---|---|---|---|---|
 | Oeste | 0.02 → 0.03 | 0.0 | 0.88 | 7A/1F | 3.0 m |  |
-| Sul | 0.01 → 0.0 | 0.0 | 0.34 | 5A/1F | 6.0 m |  |
+| Sul | 0.01 → 0.0 | 0.0 | 0.36 | 5A/1F | 6.0 m |  |
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (14 h, cobertura 99%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (15 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
@@ -42,16 +42,16 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Alfredo Wagner 54.3, Rio do Ca
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 19/12 10:50 |
-| Barragem Sul Ituporanga | 0.0 | 5A/1F | 0 | 6.0 m | 19/12 10:50 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 19/12 11:20 |
+| Barragem Sul Ituporanga | 0.0 | 5A/1F | 0 | 6.0 m | 19/12 11:20 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.02 m** · fallback -0.05 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.03 m** · fallback -0.05 m
 - **A) SDC-00013:** baseline 2.14 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
-- **B) DC-RS Dom Tito:** baseline 2.09 m · pico v1.0 ~3.7 m (banda 3.3–4.2) → **Normal**
-- **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 3.72 m · DC-RS 3.7 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 7.51 m
+- **B) DC-RS Dom Tito:** baseline 2.09 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
+- **Δ pico (B − A): +0.00 m** · classe inalterada
+- nível atual: SDC 3.98 m · DC-RS 3.95 m · Kanitz (checagem, offset→Dom Tito NÃO CALIBRADO): 7.8 m
 
 ## ⚠ Avisos desta coleta
 
