@@ -1,7 +1,7 @@
-# Cheia — Rio do Sul (SC) — 2026-12-20 03:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-20 03:03 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 5.08 m — **ATENÇÃO** · tendência estável/caindo
-- SDC-00013: 5.23 m · DC-RS Dom Tito: 5.08 m · offset medido DC-RS−SDC: -0.15 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 5.11 m — **ATENÇÃO** · tendência estável/caindo
+- SDC-00013: 5.23 m · DC-RS Dom Tito: 5.11 m · offset medido DC-RS−SDC: -0.12 m
 **Chuva 24h máx (drivers):** 63.2 mm
 **EVENTO ATIVO:** 🔴 SIM
 
@@ -18,10 +18,10 @@
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.15 m** · fallback -0.06 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.12 m** · fallback -0.06 m
 - **A) SDC-00013:** baseline 5.14 m · (estimador indisponível)
 - **B) DC-RS Dom Tito:** baseline 5.08 m · (estimador indisponível)
-- nível atual: SDC 5.23 m · DC-RS 5.08 m
+- nível atual: SDC 5.23 m · DC-RS 5.11 m
 
 ## ⚠ Avisos desta coleta
 
