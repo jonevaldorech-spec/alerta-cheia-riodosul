@@ -1,27 +1,27 @@
-# Cheia — Rio do Sul (SC) — 2026-12-20 05:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-20 05:30 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 5.01 m — **ATENÇÃO** · tendência estável/caindo
-- SDC-00013: 5.14 m · DC-RS Dom Tito: 5.01 m · offset medido DC-RS−SDC: -0.13 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 4.98 m — **ATENÇÃO** · tendência estável/caindo
+- SDC-00013: 5.12 m · DC-RS Dom Tito: 4.98 m · offset medido DC-RS−SDC: -0.14 m
 **Chuva 24h máx (drivers):** 63.2 mm
 **EVENTO ATIVO:** 🔴 SIM
 
-**🎯 MODO CRISTA (nowcast — chuva encerrada, réguas-líder viradas):** pico ~5.02 m → **ATENÇÃO** · crista já atingida/passando
-- método: projeção da trajetória (decaimento linear da taxa, validado −0,03/+0,02 nos ev.15/16). Taxa atual -0.037 m/h (anterior -0.046 m/h) · chuva-driver 2h 0.0 mm/h
+**🎯 MODO CRISTA (nowcast — chuva encerrada, réguas-líder viradas):** pico ~5.0 m → **ATENÇÃO** · crista já atingida/passando
+- método: projeção da trajetória (decaimento linear da taxa, validado −0,03/+0,02 nos ev.15/16). Taxa atual -0.04 m/h (anterior -0.039 m/h) · chuva-driver 2h 0.0 mm/h
 - réguas-líder: Pouso Redondo: virou · Trombudo Central: virou · Agrolandia: virou
 
 ## Barragens (Asthon)
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.56 | 7A/1F | 0 | 5.25 m | 20/12 04:50 |
-| Barragem Sul Ituporanga | 7.78 | 5A/1F | 0 | 15.5 m | 20/12 04:50 |
+| Barragem Oeste Taió | 0.56 | 7A/1F | 0 | 5.25 m | 20/12 05:20 |
+| Barragem Sul Ituporanga | 7.78 | 5A/1F | 0 | 15.5 m | 20/12 05:20 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.13 m** · fallback -0.06 m
-- **A) SDC-00013:** baseline 5.06 m · (estimador indisponível)
-- **B) DC-RS Dom Tito:** baseline 5.0 m · (estimador indisponível)
-- nível atual: SDC 5.14 m · DC-RS 5.01 m
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.14 m** · fallback -0.06 m
+- **A) SDC-00013:** baseline 5.03 m · (estimador indisponível)
+- **B) DC-RS Dom Tito:** baseline 4.97 m · (estimador indisponível)
+- nível atual: SDC 5.12 m · DC-RS 4.98 m
 
 ## ⚠ Avisos desta coleta
 
