@@ -1,20 +1,20 @@
-# Cheia — Rio do Sul (SC) — 2026-12-21 23:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-22 00:00 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.68 m — **Normal** · tendência estável/caindo
-- SDC-00013: 3.75 m · DC-RS Dom Tito: 3.68 m · offset medido DC-RS−SDC: -0.07 m
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 3.64 m — **Normal** · tendência estável/caindo
+- SDC-00013: 3.75 m · DC-RS Dom Tito: 3.64 m · offset medido DC-RS−SDC: -0.11 m
 **Chuva 24h máx (drivers):** 7.8 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — acumulado rolante ch6h do painel (histórico do ato insuficiente: 1 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — acumulado rolante ch6h do painel (histórico do ato insuficiente: 0 h, cobertura 0%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
 | Agrolandia | 7.0 |
 | Aurora | 0.7 |
 | Trombudo Central | 0.4 |
-| Taio | 0.3 |
-| Rio do Sul | 0.1 |
 | Ituporanga | 0.1 |
+| Rio do Sul | 0.0 |
+| Taio | 0.0 |
 | Salete | 0.0 |
 | Rio do Oeste | 0.0 |
 | Laurentino | 0.0 |
@@ -27,16 +27,16 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Alfredo Wagner 0.0, Rio do Cam
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.1 m | 21/12 23:25 |
-| Barragem Sul Ituporanga | 4.14 | 5A/1F | 0 | 13.5 m | 21/12 23:25 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.1 m | 21/12 23:55 |
+| Barragem Sul Ituporanga | 4.14 | 5A/1F | 0 | 13.5 m | 21/12 23:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
-Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.07 m** · fallback -0.1 m
-- **A) SDC-00013:** baseline 3.77 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
-- **B) DC-RS Dom Tito:** baseline 3.67 m · pico v1.0 ~3.7 m (banda 3.2–4.2) → **Normal**
+Referência ATIVA: **DC-RS (Asthon Ponte Dom Tito)** · offset medido DC-RS−SDC: **-0.11 m** · fallback -0.1 m
+- **A) SDC-00013:** baseline 3.74 m · pico v1.0 ~3.8 m (banda 3.3–4.3) → **Normal**
+- **B) DC-RS Dom Tito:** baseline 3.64 m · pico v1.0 ~3.7 m (banda 3.2–4.2) → **Normal**
 - **Δ pico (B − A): -0.10 m** · classe inalterada
-- nível atual: SDC 3.75 m · DC-RS 3.68 m
+- nível atual: SDC 3.75 m · DC-RS 3.64 m
 
 ## ⚠ Avisos desta coleta
 
