@@ -1,6 +1,6 @@
-# Cheia — Rio do Sul (SC) — 2026-12-23 19:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-23 19:47 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.46 m — **Normal** · tendência subindo
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.46 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.53 m · DC-RS Dom Tito: 2.46 m · offset medido DC-RS−SDC: -0.07 m
 **Chuva 24h máx (drivers):** 6.7 mm
 **EVENTO ATIVO:** 🟢 não
@@ -14,8 +14,8 @@
 | Trombudo Central | 3.6 |
 | Salete | 2.4 |
 | Rio do Oeste | 2.4 |
-| Agronomica | 2.0 |
 | Agrolandia | 1.8 |
+| Agronomica | 1.8 |
 | Rio do Sul | 1.1 |
 | Taio | 0.1 |
 | Ituporanga | 0.0 |
@@ -27,8 +27,8 @@ _Chuva-acima (contexto de barragem, fora do cj):_ Taio_montante 14.2, Rio do Cam
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 23/12 19:25 |
-| Barragem Sul Ituporanga | 0.0 | 5A/1F | 0 | 4.5 m | 23/12 19:25 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 23/12 19:35 |
+| Barragem Sul Ituporanga | 0.0 | 5A/1F | 0 | 4.5 m | 23/12 19:35 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
