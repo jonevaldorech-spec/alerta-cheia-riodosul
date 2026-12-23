@@ -1,4 +1,4 @@
-# Cheia — Rio do Sul (SC) — 2026-12-23 07:47 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-23 08:00 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.59 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.67 m · DC-RS Dom Tito: 2.59 m · offset medido DC-RS−SDC: -0.08 m
@@ -9,8 +9,8 @@
 
 | Barragem | % uso | Comportas | Vertido | Montante | Medida em |
 |---|---|---|---|---|---|
-| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 23/12 07:35 |
-| Barragem Sul Ituporanga | 0.0 | 5A/1F | 0 | 5.0 m | 23/12 07:35 |
+| Barragem Oeste Taió | 0.03 | 7A/1F | 0 | 3.0 m | 23/12 07:55 |
+| Barragem Sul Ituporanga | 0.0 | 5A/1F | 0 | 5.0 m | 23/12 07:55 |
 
 ## Referência de nível — DC-RS Dom Tito (troca de datum)
 
