@@ -1,4 +1,4 @@
-# Cheia — Rio do Sul (SC) — 2026-12-24 14:30 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-24 14:38 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.33 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.39 m · DC-RS Dom Tito: 2.33 m · offset medido DC-RS−SDC: -0.06 m
@@ -9,14 +9,14 @@
 
 | Município | Chuva do ato (mm) |
 |---|---|
-| Salete | 23.8 |
-| Pouso Redondo | 8.4 |
-| Trombudo Central | 0.6 |
-| Taio | 0.4 |
+| Salete | 14.8 |
+| Pouso Redondo | 9.0 |
+| Trombudo Central | 7.9 |
+| Taio | 3.0 |
+| Rio do Oeste | 0.4 |
 | Rio do Sul | 0.0 |
 | Ituporanga | 0.0 |
 | Aurora | 0.0 |
-| Rio do Oeste | 0.0 |
 | Laurentino | 0.0 |
 | Agrolandia | 0.0 |
 | Agronomica | 0.0 |
