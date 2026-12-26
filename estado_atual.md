@@ -1,13 +1,9 @@
-# Cheia — Rio do Sul (SC) — 2026-12-26 05:58 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-26 06:00 (local −03)
 
-**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.4 m — **Normal** · tendência subindo
+**Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.4 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.46 m · DC-RS Dom Tito: 2.4 m · offset medido DC-RS−SDC: -0.06 m
 **Chuva 24h máx (drivers):** 32.0 mm
-**EVENTO ATIVO:** 🔴 SIM
-
-**🎯 MODO CRISTA (nowcast — chuva encerrada, réguas-líder viradas):** pico ~2.4 m → **Normal** · crista já atingida/passando
-- método: projeção da trajetória (decaimento linear da taxa, validado −0,03/+0,02 nos ev.15/16). Taxa atual 0.002 m/h (anterior -0.01 m/h) · chuva-driver 2h 0.0 mm/h
-- réguas-líder: Pouso Redondo: virou · Trombudo Central: virou · Agrolandia: subindo
+**EVENTO ATIVO:** 🟢 não
 
 ## Barragens (Asthon)
 
