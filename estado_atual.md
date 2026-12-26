@@ -1,11 +1,11 @@
-# Cheia — Rio do Sul (SC) — 2026-12-26 17:00 (local −03)
+# Cheia — Rio do Sul (SC) — 2026-12-26 17:02 (local −03)
 
 **Rio do Sul (DC-RS (Asthon Ponte Dom Tito)):** 2.55 m — **Normal** · tendência estável/caindo
 - SDC-00013: 2.61 m · DC-RS Dom Tito: 2.55 m · offset medido DC-RS−SDC: -0.06 m
 **Chuva 24h máx (drivers):** 32.0 mm
 **EVENTO ATIVO:** 🟢 não
 
-## Chuva-jusante fundida DO ATO — soma horária desde o vale (13 h, cobertura 100%)
+## Chuva-jusante fundida DO ATO — soma horária desde o vale (14 h, cobertura 100%)
 
 | Município | Chuva do ato (mm) |
 |---|---|
